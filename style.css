@@ -1,0 +1,416 @@
+/* HAMBURGER HIDE ON DESKTOP */
+.hamburger {
+    font-size: 30px;
+    display: none;
+    cursor: pointer;
+}
+
+/* Desktop Menu */
+.menu {
+    display: flex;
+    align-items: left;
+    gap: 10px;
+}
+
+/* -------------------- MOBILE VIEW -------------------- */
+
+@media (max-width: 768px) {
+
+    .hamburger {
+        display: block;
+       align-items: right;
+    }
+
+    /* Menu hide by default on mobile */
+    .menu {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: white;
+        padding: 20px 0;
+        box-shadow: 0px 8px 20px rgba(0,0,0,0.1);
+        margin-top: 20px;
+    }
+
+    /* When show class added via JS */
+    .menu.show {
+        display: flex;
+    }
+
+    .ulbox {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .logindiv {
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+}
+
+
+.navbar1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    flex-wrap: wrap;
+}
+
+.ulbox {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    font-size: 18px;
+}
+
+.logindiv {
+    display: flex;
+    gap: 10px;
+}
+
+.button {
+    background: transparent;
+    border: none;
+    padding: 8px;
+}
+
+
+@media (max-width: 768px) {
+    .navbar1 {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .ulbox {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+
+
+.herosector {
+    padding-left: 50px;
+    margin-top: 80px;
+}
+
+.table {
+    margin: auto;
+    width: 90%;
+}
+
+.firstlogo img {
+    width: 100%;
+    max-width: 350px;
+}
+
+@media (max-width: 900px) {
+    .table {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .herosector {
+        padding-left: 0;
+        margin-top: 30px;
+    }
+}
+
+
+.search-bar {
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 25px;
+    background: #fff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    width: fit-content;
+    flex-wrap: wrap;
+}
+
+.search-btn {
+    background: #0f6fe9;
+    color: #fff;
+    border: none;
+    padding: 10px 40px;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) {
+    .search-bar {
+        flex-direction: column;
+        width: 90%;
+        text-align: center;
+    }
+
+    .divider {
+        display: none;
+    }
+}
+
+
+
+.how-it-works {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.steps {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.step {
+    max-width: 250px;
+}
+
+@media (max-width: 900px) {
+    .steps {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+}
+
+
+.why-choose-us {
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 5%;
+    gap: 40px;
+}
+
+.left img {
+    width: 100%;
+    max-width: 450px;
+}
+
+.right {
+    width: 50%;
+}
+
+@media (max-width: 900px) {
+    .why-choose-us {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .right {
+        width: 100%;
+    }
+}
+
+/* -------- CAR CARDS --------- */
+
+.car-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    width: 90%;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+}
+
+/* R  GRID */
+@media (max-width: 1024px) {
+    .car-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .car-container {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+
+
+.sec5box img {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* --------------------d SECTION ------------- */
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px;
+    background: white;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-img img {
+    width: 280px;
+}
+
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .hero-content,
+    .hero-img {
+        width: 100%;
+    }
+}
+
+/* -------------------- FOOTER -------------------- */
+
+footer {
+    background: #0a0d3a;
+    padding: 40px 50px;
+    color: #fff;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.footer-col a {
+    display: block;
+    margin: 5px 0;
+    color: #ccc;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    padding: 40px;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.testimonial-card {
+    width: 100%;
+    max-width: 1100px;
+    background: white;
+    border-radius: 20px;
+    display: flex;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-box {
+    width: 35%;
+}
+
+.content-box {
+    width: 50%;
+    padding: 40px;
+}
+
+.rating h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+.rating span {
+    font-size: 20px;
+    color: gray;
+}
+
+.stars {
+    font-size: 22px;
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.profile h3 {
+    font-size: 24px;
+    margin-bottom: 3px;
+}
+
+.profile p {
+    color: gray;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .testimonial-card {
+        flex-direction: column;
+    }
+
+    .image-box,
+    .content-box {
+        width: 100%;
+    }
+}
